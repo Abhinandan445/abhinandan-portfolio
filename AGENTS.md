@@ -1,5 +1,29 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# AGENTS.md
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+This portfolio represents a Senior Software Engineer.
+
+Priorities:
+
+1. Premium UI quality
+2. Clean architecture
+3. Performance
+4. Accessibility
+5. Mobile responsiveness
+6. Modern 2026 design trends
+
+Never create generic portfolio layouts.
+
+Prefer:
+
+- Glassmorphism
+- Aurora backgrounds
+- Framer Motion
+- Reusable components
+- Strong TypeScript typing
+
+Target audience:
+
+- CTOs
+- Engineering Managers
+- Senior Recruiters
+

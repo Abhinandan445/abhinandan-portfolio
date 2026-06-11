@@ -23,6 +23,37 @@
 # misc
 .DS_Store
 *.pem
+Thumbs.db
+
+# local agent / assistant instructions
+AGENTS.md
+Agents.md
+agents.md
+CLAUDE.md
+
+# credentials and local secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+secrets.*
+credentials.*
+service-account*.json
+firebase-adminsdk*.json
+google-credentials*.json
+aws-credentials*
+
+# personal documents
+/public/Abhinandan-Tiwari-Resume.pdf
+*.pdf
 
 # debug
 npm-debug.log*
@@ -30,8 +61,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# local tool state
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+.history/
 
 # vercel
 .vercel
