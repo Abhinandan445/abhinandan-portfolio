@@ -51,9 +51,6 @@ firebase-adminsdk*.json
 google-credentials*.json
 aws-credentials*
 
-# personal documents
-/public/Abhinandan-Tiwari-Resume.pdf
-*.pdf
 
 # debug
 npm-debug.log*
