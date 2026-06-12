@@ -26,9 +26,6 @@ export function HeroSection() {
         className="mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.02fr_0.98fr]"
       >
         <div>
-          <motion.div variants={fadeUp}>
-            <Badge>Available for high-impact frontend systems</Badge>
-          </motion.div>
           <motion.h1
             variants={fadeUp}
             className="mt-7 max-w-4xl break-words text-4xl font-semibold leading-[1.02] text-white sm:text-6xl sm:leading-[0.98] lg:text-7xl"
@@ -42,12 +39,21 @@ export function HeroSection() {
             {siteConfig.description}
           </motion.p>
 
-          <motion.div variants={fadeUp} className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <MagneticLink href="#projects" className={buttonClassName({ variant: "primary" })}>
+          <motion.div
+            variants={fadeUp}
+            className="mt-8 flex flex-col gap-3 sm:flex-row"
+          >
+            <MagneticLink
+              href="#projects"
+              className={buttonClassName({ variant: "primary" })}
+            >
               View Case Studies
               <MoveRight size={18} />
             </MagneticLink>
-            <MagneticLink href="#contact" className={buttonClassName({ variant: "secondary" })}>
+            <MagneticLink
+              href="#contact"
+              className={buttonClassName({ variant: "secondary" })}
+            >
               Start a Conversation
               <Mail size={18} />
             </MagneticLink>
@@ -63,7 +69,10 @@ export function HeroSection() {
             </MagneticLink>
           </motion.div>
 
-          <motion.div variants={fadeUp} className="mt-8 flex flex-wrap items-center gap-3">
+          <motion.div
+            variants={fadeUp}
+            className="mt-8 flex flex-wrap items-center gap-3"
+          >
             <MagneticLink
               href={siteConfig.linkedin}
               target="_blank"
@@ -99,7 +108,10 @@ export function HeroSection() {
           </motion.div>
         </div>
 
-        <motion.div variants={fadeUp} className="relative mx-auto w-full max-w-[620px] lg:-mr-8">
+        <motion.div
+          variants={fadeUp}
+          className="relative mx-auto w-full max-w-[620px] lg:-mr-8"
+        >
           <div className="absolute inset-x-10 inset-y-16 rounded-full bg-cyan-300/10 blur-3xl" />
           <HeroVisualization />
         </motion.div>
