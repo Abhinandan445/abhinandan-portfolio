@@ -3,7 +3,7 @@
 import { ArrowDown, Download, Link2, Mail, MoveRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { fadeUp, staggerContainer } from "@/animations/variants";
-import { InteractiveOrb } from "@/components/interactive-orb";
+import { HeroVisualization } from "@/components/hero-visualization";
 import { MagneticLink } from "@/components/magnetic-link";
 import { Badge, GlassCard } from "@/components/ui/card";
 import { buttonClassName } from "@/components/ui/button";
@@ -31,7 +31,7 @@ export function HeroSection() {
           </motion.div>
           <motion.h1
             variants={fadeUp}
-            className="mt-7 max-w-4xl text-5xl font-semibold leading-[0.98] text-white sm:text-6xl lg:text-7xl"
+            className="mt-7 max-w-4xl break-words text-4xl font-semibold leading-[1.02] text-white sm:text-6xl sm:leading-[0.98] lg:text-7xl"
           >
             {siteConfig.headline}
           </motion.h1>
@@ -99,18 +99,9 @@ export function HeroSection() {
           </motion.div>
         </div>
 
-        <motion.div variants={fadeUp} className="relative">
-          <InteractiveOrb />
-          <GlassCard className="absolute -left-3 top-10 hidden w-44 p-4 md:block">
-            <p className="text-xs uppercase tracking-[0.16em] text-zinc-400">Current</p>
-            <p className="mt-1 text-lg font-semibold text-white">HARMAN</p>
-            <p className="text-sm text-cyan-100">Senior Software Engineer</p>
-          </GlassCard>
-          <GlassCard className="absolute -right-3 bottom-12 hidden w-48 p-4 md:block">
-            <p className="text-xs uppercase tracking-[0.16em] text-zinc-400">Focus</p>
-            <p className="mt-1 text-lg font-semibold text-white">Micro Frontends</p>
-            <p className="text-sm text-emerald-100">Scalable UI architecture</p>
-          </GlassCard>
+        <motion.div variants={fadeUp} className="relative mx-auto w-full max-w-[620px] lg:-mr-8">
+          <div className="absolute inset-x-10 inset-y-16 rounded-full bg-cyan-300/10 blur-3xl" />
+          <HeroVisualization />
         </motion.div>
       </motion.div>
 
